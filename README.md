@@ -13,7 +13,7 @@ Zone is a real-time chat application built using Node.js and Socket.IO. It enabl
 
 ## Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, CSS
 - **Backend:** Node.js
 - **Real-Time Communication:** Socket.IO
 - **Development Tool:** Nodemon
